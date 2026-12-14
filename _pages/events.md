@@ -7,7 +7,7 @@ nav: true
 nav_order: 6
 ---
 
-- <a href='https://geometryvcu.github.io/rgd2026/'>Richmond Geometry Days Spring 2027</a><br/>
+- <a href='https://geometryvcu.github.io/rgd2027/'>Richmond Geometry Days Spring 2027</a><br/>
   VCU, March 2027<br/>
   supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2528113'>DMS-2528113</a>
   
