@@ -55,11 +55,11 @@ I have recently coorganized the following events (see the <a href='https://nicol
 - the <a href='https://geometryvcu.github.io/rgd2027/'>Richmond Geometry Day</a><br/>
   an occasional workshop at VCU<br/>
   the <a href='https://geometryvcu.github.io/rgd2027/'>Spring 2027</a> edition is supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2528113'>DMS-2528113</a><br/>
-  the <a href='https://geometryvcu.github.io/rgd2026/'>Spring 2026</a> edition is supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2349810'>DMS-2349810</a><br/>
+  the <a href='https://geometryvcu.github.io/rgd2026/'>Spring 2026</a> edition was supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2349810'>DMS-2349810</a><br/>
 
 - the <a href='https://www.maagc.info/cuny-2025'>Mid-Atlantic Algebra, Geometry, and Combinatorics (MAAGC)</a><br/>
   the MAAGC workshop from 2024-2026 is supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2408985&HistoricalAwards=false'>DMS-2408985</a><br/>
-  the <a href='https://www.maagc.info/richmond-2026'>2026</a> edition will be held at VCU, October 23-25, 2026
+  the <a href='https://www.maagc.info/richmond-2026'>2026</a> edition was held at VCU, October 23-25, 2026
 
 - <a href='https://ricerca.mat.uniroma3.it/users/moduli/harmonies/index.html'>Harmonies in Moduli Spaces - in occasion of Lucia Caporaso's birthday</a><br/>
   Università Roma Tre, Italy, June 9-13, 2025<br/>
