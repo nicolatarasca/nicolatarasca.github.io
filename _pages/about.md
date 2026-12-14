@@ -52,7 +52,7 @@ I have recently coorganized the following events (see the <a href='https://nicol
   the <a href='https://geometryvcu.github.io/rgm2023/'>2023</a> edition was supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2240741'>DMS-2240741</a><br/>
   the first two editions were held virtually in <a href='https://geometryvcu.github.io/rgm2021/'>2021</a> and <a href='https://geometryvcu.github.io/rgm2022/'>2022</a>
 
-- the <a href='https://geometryvcu.github.io/rgd2026/'>Richmond Geometry Day</a><br/>
+- the <a href='https://geometryvcu.github.io/rgd2027/'>Richmond Geometry Day</a><br/>
   an occasional workshop at VCU<br/>
   the <a href='https://geometryvcu.github.io/rgd2027/'>Spring 2027</a> edition is supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2528113'>DMS-2528113</a><br/>
   the <a href='https://geometryvcu.github.io/rgd2026/'>Spring 2026</a> edition is supported by NSF grant <a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2349810'>DMS-2349810</a><br/>
